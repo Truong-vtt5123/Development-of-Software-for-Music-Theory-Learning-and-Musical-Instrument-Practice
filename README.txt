@@ -1,0 +1,1 @@
+Sao lưu rồi chép core và ui vào dự án. Chạy python main.py. Không cần cài thư viện mới. Ký âm gần đúng: dùng tempo/nhịp đầu, trường độ làm tròn, dấu thăng, chia khuông theo cao độ; chưa có dấu lặng, nối nốt, giọng, nhịp thay đổi hoặc khắc bản nhạc đầy đủ.
